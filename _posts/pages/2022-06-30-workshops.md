@@ -2,6 +2,7 @@
 layout: project
 permalink: /:title/
 category: ['overview', 'workshops']
+published: false
 
 meta:
   keywords: "Workshops, Events"
@@ -93,7 +94,7 @@ images:
 
 # Workshops
 
-I'm obsessed with exploring textiles as tactile interfaces and love to share my passion for crafting soft interactions through various events. You can join one of my workshops to explore the possibilities of e-textiles, incorporating traditional textile crafts like embroidery, weaving, and knitting and translating touch to sounds and visuals. If this sparks your interest, don't hesitate to reach out to me at <a title="{{ site.email }}" href="mailto:{{ site.email }}">{{ site.email }}</a>. I'm also happy to design cross-disciplinary workshops so if you have an idea or want me to come up with a fun cross-over, let me know.
+I love exploring textiles as tactile interfaces and to share my passion for crafting soft interactions through various events. You can join one of my workshops to explore the possibilities of e-textiles, incorporating traditional textile crafts like embroidery, weaving, and knitting and translating touch to sounds and visuals. If this sparks your interest, don't hesitate to reach out to me at <a title="{{ site.email }}" href="mailto:{{ site.email }}">{{ site.email }}</a>. I'm also happy to design cross-disciplinary workshops so if you have an idea or want me to come up with a fun cross-over, let me know.
 
 Take a glimpse at some past workshop impressions, and stay updated on upcoming workshops and events by following me on <a title="Instagram" href="{{ site.instagram }}" target="_blank">Instagram</a>!
 

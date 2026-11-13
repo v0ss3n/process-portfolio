@@ -2,6 +2,7 @@
 layout: project
 permalink: /:title/
 category: collaborations
+published: false
 
 meta:
   keywords: "Digital fashion, Digital design"
@@ -104,7 +105,6 @@ images:
     alt: "digital fashion renders"
 
 ---
-As a freelance digital fashion designer, I specialize in CLO3D. If you're interested in collaborating or have any inquiries, feel free to reach out to me via <a title="{{ site.email }}" href="mailto:{{ site.email }}">{{ site.email }}</a>.
 
 For a glimpse of my work, check out some examples showcased here, or have a look at [Digital Fashion Field on Instagram](https://www.instagram.com/digitalfashionfield/){:target="_blank"}: this is a collaborative project with Nina Pen. We organized CLO3D challenges open for anyone to join, to explore digital fashion in an open and creative environment.
 

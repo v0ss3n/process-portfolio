@@ -1,7 +1,7 @@
 ---
 layout: project
 permalink: /:title/
-category: collaborations
+# category: collaborations
 
 meta:
   keywords: "tactile interfaces"

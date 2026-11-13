@@ -2,6 +2,7 @@
 layout: project
 permalink: /:title/
 category: collaborations
+published: false
 
 meta:
   keywords: "3D printing, Wearables"

@@ -58,12 +58,12 @@ The research, reflections and conclusions come from conversations with spinners 
 
 <!-- ![]({{ site.baseurl }}/assets/images/projects/sensor-spinster/woven-knit.jpg) -->
 
-<!-- You can click on the four categories below to read more about my research. -->
+You can click on the four categories below to read more about the research.
 
-Categories
+<!-- Categories
 - Materials
 - Spinning
-- Testing
+- Testing -->
 
 
 
@@ -1098,10 +1098,10 @@ I made a swatch tester to accompany the sensor archive: a variable resistance an
 Here is the first iteration tested on a woven sensor:
 
 ![]({{ site.baseurl }}/assets/images/projects/sensor-spinster/IMG_9178.JPG)
-<!-- 
+
 And here the finished tester:
 
-![]({{ site.baseurl }}/assets/images/projects/sensor-spinster/IMG_9606.JPG) -->
+![]({{ site.baseurl }}/assets/images/projects/sensor-spinster/IMG_9606.JPG)
 
 
 <video width="480" height="300" controls playsinline muted>
